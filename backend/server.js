@@ -10,10 +10,13 @@ const userRoutes = require("./routes/users");
 const productRoutes = require("./routes/products");
 const orderRoutes = require("./routes/orders");
 
-app.use("/users",userRoutes);
-app.use("/products",productRoutes);
-app.use("/orders",orderRoutes);
+app.use("/users", userRoutes);
+app.use("/products", productRoutes);
+app.use("/orders", orderRoutes);
 
-app.listen(5000,()=>{
- console.log("Server Running");
+// Use Render's PORT
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, () => {
+  console.log(`Server Running on Port ${PORT}`);
 });
