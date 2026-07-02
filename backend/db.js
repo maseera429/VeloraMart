@@ -1,0 +1,10 @@
+const mysql = require("mysql2");
+
+const db = mysql.createConnection({
+  host:"localhost",
+  user:"root",
+  password:"Masu59@bb",
+  database:"ecommerce"
+});
+
+module.exports = db;
