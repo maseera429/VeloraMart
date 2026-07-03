@@ -13,6 +13,10 @@ const orderRoutes = require("./routes/orders");
 app.use("/users", userRoutes);
 app.use("/products", productRoutes);
 app.use("/orders", orderRoutes);
+// Home route
+app.get("/", (req, res) => {
+  res.send("VeloraMart Backend is Running 🚀");
+});
 
 // Use Render's PORT
 const PORT = process.env.PORT || 5000;
